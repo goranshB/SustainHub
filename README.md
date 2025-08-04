@@ -116,6 +116,8 @@ SustainHub/
 ### File Upload
 - `POST /api/upload/image` - Upload issue image
 
+
+
 ## Installation & Setup
 
 ### Prerequisites
@@ -220,16 +222,3 @@ REACT_APP_GEOAPIFY_API_KEY=your_geoapify_api_key
 - **Environment Variables** - Sensitive data stored securely
 - **Role-based Access** - Different permissions for users and admins
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support
-
-For support, issues, or feature requests, please:
-1. Open an issue on GitHub
-2. Contact the development team
-
----
-
-**Made with ❤️ for building better communities**
